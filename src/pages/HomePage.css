@@ -1,0 +1,235 @@
+.homepage {
+    background-size: cover;
+    background-position: center 1%; /* Moved the background image further down */
+    background-repeat: no-repeat;
+    min-height: 100vh; /* Ensure the div takes at least the full viewport height */
+    display: flex;
+    flex-direction: column; /* Arrange items vertically */
+    /* align-items: center; */ /* Removed to allow children to stretch */
+    justify-content: flex-start;  /* Align to the top */
+    color: white; /* Example: set text color for better visibility */
+    position: relative; /* Needed for pseudo-element positioning */
+    z-index: 1; /* Ensure content is above blurred background */
+    width: 100%; /* Ensure homepage takes full width */
+}
+
+.homepage::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: var(--bg-image); /* Use a CSS variable for the image */
+    background-size: cover;
+    background-position: center 1%; /* Match positioning with .homepage */
+    background-repeat: no-repeat;
+    filter: blur(10px); /* Apply blur to the background image only */
+    z-index: -1; /* Place behind the content */
+}
+
+.homepage-main-section {
+    display: flex;
+    justify-content: space-around; /* Distribute items with space between them */
+    align-items: center;
+    width: 100%; /* Ensure it takes full width */
+    margin-top: 50px; /* Adjust vertical position below the navbar */
+}
+
+.homepage-content {
+    /* Removed align-self and margin-top/left as they are now handled by homepage-main-section */
+    padding: 20px; /* Add some padding around the text */
+    text-align: left;
+    flex: 1; /* Allow content to grow */
+    margin-left: 5%; /* Keep left margin for text */
+}
+
+.main-text {
+    font-size: 3.8rem; /* Slightly increased font size for prominence */
+    font-weight: bold;
+    color: white;
+    transition: color 0.3s ease;
+    margin-bottom: 15px; /* Increased space between main and sub text */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); /* Added text shadow for better readability */
+}
+
+.main-text:hover {
+    color: #ff6600; /* Changed to orange on hover */
+}
+
+.sub-text {
+    font-size: 2.0rem; /* Slightly increased font size */
+    font-weight: bold;
+    color: white;
+    transition: color 0.3s ease;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); /* Added text shadow for better readability */
+}
+
+.sub-text:hover {
+    color: #ff6600; /* Changed to orange on hover */
+}
+
+.burger-call-to-action {
+    max-width: 40%; /* Adjust size as needed, allowing space for text */
+    height: auto;
+    margin-right: 5%; /* Adjust right margin for positioning */
+    /* Removed margin-top as it's now handled by homepage-main-section */
+}
+
+.chef-burger {
+    max-width: 40%; /* Adjust size as needed, allowing space for text */
+    height: auto;
+    margin-right: 5%; /* Adjust right margin for positioning */
+}
+
+.homepage-bottom-text {
+    text-align: center;
+    margin-top: auto; /* Push this section to the bottom */
+    padding-top: 80px; /* Increased top padding to move text down */
+    padding-bottom: 37px;
+    width: 100%;
+}
+
+.hot-items-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    transition: color 0.3s ease;
+}
+
+.hot-items-title:hover {
+    color: #ff6600;
+}
+
+.organic-ingredients-text {
+    font-size: 1.5rem;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    transition: color 0.3s ease;
+}
+
+.organic-ingredients-text:hover {
+    color: #ff6600;
+}
+
+.burger-cards-container {
+    display: flex;
+    flex-wrap: nowrap; /* Keep all items in one line */
+    overflow-x: auto; /* Enable horizontal scrolling if items exceed container width */
+    justify-content: center; /* Center the items horizontally */
+    gap: 30px; /* Space between cards */
+    padding: 20px;
+    width: 100%;
+    max-width: 1200px; /* Limit the maximum width of the container */
+    margin: 40px auto; /* Center the container and add vertical space */
+}
+
+.homepage-promo-section {
+    display: flex;
+    flex-direction: row; /* Change to row to align text and image horizontally */
+    justify-content: center; /* Center the text and image */
+    align-items: center; /* Center items vertically within the section */
+    margin-top: 50px; /* Adjust as needed to position below cards */
+    padding: 20px;
+    width: 100%;
+    gap: 10px; /* Reduce gap between the text and image */
+}
+
+.promo-text {
+    font-size: 3.5rem; /* Increased font size for emphasis */
+    font-weight: bold;
+    color: white;
+    margin-bottom: 0; /* Remove bottom margin as elements are now side-by-side */
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.9);
+    text-align: right; /* Align text to the right for better visual balance next to the image */
+    /* flex: 1; */ /* Removed flex:1 to allow content to shrink and fit closer */
+    padding-left: 0; /* Remove padding as gap will control spacing */
+    transition: color 0.3s ease;
+}
+
+.promo-text:hover {
+    color: #ff6600;
+}
+
+.burger-combo-image {
+    max-width: 45%; /* Increased size */
+    height: auto;
+    margin-top: 0; /* Remove top margin as elements are now side-by-side */
+    padding-right: 0; /* Remove padding as gap will control spacing */
+    box-shadow: 0 0 20px 10px rgba(17, 15, 12, 0.7); /* Added a glow effect */
+}
+
+.who-are-we-section {
+    text-align: center;
+    padding: 50px 20px; /* Add padding around the section */
+    width: 100%;
+    margin-top: 30px; /* Space from the section above */
+}
+
+.who-are-we-title {
+    font-size: 3rem;
+    font-weight: bold;
+    color: white;
+    text-shadow: 2px 2px 6px rgba(213, 121, 15, 0.9);
+    transition: color 0.3s ease;
+}
+
+.who-are-we-title:hover {
+    color: #ff6600;
+}
+
+.community-text-section {
+    text-align: left; /* Align text to the left */
+    padding: 20px; /* Add some padding */
+    width: 100%;
+    margin-top: 30px; /* Space from the section above */
+    margin-bottom: 50px; /* Space from the bottom */
+    padding-left: 5%; /* Push text from the left edge */
+}
+
+.community-text {
+    font-size: 1.6rem; /* Increased font size */
+    color: white;
+    font-family: 'Georgia', serif; /* Example of a different font style */
+    text-shadow: 1px 1px 3px rgba(232, 5, 5, 0.7);
+    max-width: 800px; /* Limit text width for readability */
+    line-height: 1.8; /* Increased line height for more space between lines */
+    transition: color 0.3s ease;
+}
+
+.community-text:hover {
+    color: black;
+}
+
+.how-it-works-cards-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.how-it-works-section {
+    text-align: center;
+    padding: 50px 20px;
+    width: 100%;
+    margin-top: 30px;
+}
+
+.how-it-works-title {
+    font-size: 4rem;
+    font-weight: bold;
+    color: white; /* Changed to white for consistency */
+    text-shadow: 2px 2px 6px rgba(217, 96, 10, 0.9);
+    transition: color 0.3s ease;
+}
+
+.how-it-works-title:hover {
+    color: #ff6600;
+}
+
+.exploding-burger {
+    display: none; /* This image is now the background, so hide the img tag */
+} 

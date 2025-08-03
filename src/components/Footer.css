@@ -1,0 +1,53 @@
+.footer {
+    background-color: black;
+    color: white;
+    padding: 30px 50px; /* Increased horizontal padding to make background appear larger */
+    display: flex;
+    justify-content: space-between; /* Distribute items to the edges */
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 50px;
+    width: 100%; /* Ensure it takes full width */
+    align-self: stretch; /* Make it stretch across the parent's width */
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 150px; /* Keep decreased min-width */
+    padding: 0 20px; /* Significantly reduced horizontal padding */
+}
+
+.footer-heading {
+    font-size: 1.5rem; /* Keep existing font size */
+    font-weight: bold;
+    color: white; /* Changed to white */
+    margin-bottom: 20px;
+}
+
+.footer-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-list li {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.footer-list li a {
+    color: white; /* Ensure link text is white */
+    text-decoration: none;
+}
+
+.footer-list li a:hover {
+    color: black; /* Changed to black on hover */
+}
+
+.footer-contact {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    color: white;
+} 
